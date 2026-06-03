@@ -1,0 +1,143 @@
+:root {
+    --body-bg: hsl(30, 54%, 90%);
+    --main-bg: hsl(0, 0%, 100%);
+    --page-title-color: hsl(24, 5%, 18%);
+    --rose800: hsl(332, 51%, 32%);
+    --stone150: hsl(30, 18%, 87%);
+    --body-text-color: hsl(30, 10%, 34%);
+    --section-title-color: hsl(14, 45%, 36%);
+    --rose50: hsl(330, 100%, 98%);
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100%;
+    display: flex;
+    font-family: "Outfit", sans-serif;
+    font-size: 1rem;
+    background-color: var(--body-bg);
+    color: var(--body-text-color);
+}
+
+main {
+    width: 100%;
+    min-width: 300px;
+    max-width: 700px;
+    margin: auto;
+    background-color: var(--main-bg);
+}
+
+section {
+    border-bottom: 1px solid rgb(128, 128, 128, .5);
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+section:first-of-type, section:last-of-type {
+    border-bottom: 0;
+}
+
+.page-image {
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/* TYPOGRAPHY */
+
+.page-title, .section-title {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+.section-title, .value {
+    color: var(--section-title-color);
+}
+
+.page-title {
+    color: var(--page-title-color);
+}
+
+.first-list-title, .first-list-item::marker {
+    color: var(--rose800);
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.first-list-item::marker, .second-list-item::marker {
+    font-size: .8em;
+}
+
+.third-list-item::marker {
+    color: var(--section-title-color);
+    font-weight: 600;
+}
+
+/* LAYOUT */
+
+.page-body {
+    padding: 2rem;
+}
+
+.page-title {
+    margin-top: 0;
+}
+
+.page-subtitle {
+    line-height: 1.6;
+}
+
+.first-section {
+    background: var(--rose50);
+    padding: 1rem;
+}
+
+.first-list, .second-list, .third-list {
+    padding: 0;
+    margin-left: 1em;
+}
+
+.first-list-item, .second-list-item, .third-list-item {
+    padding-left: 1em;
+    line-height: 1.6;
+    margin-bottom: .5em;
+}
+
+.end-section {
+    padding-bottom: 0;
+}
+
+.end-section-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.end-section-table td {
+    padding: 1em 2em;
+    border-bottom: 1px solid rgb(128, 128, 128, .5);
+}
+
+.end-section-table tr:last-child td {
+    border-bottom: 0;
+}
+
+@media (min-width: 675px) {
+    main, .page-image {
+        border-radius: 10px;
+    }
+
+    main {
+        margin: 4rem auto;
+    }
+
+    .img-container {
+        padding: 2rem 2rem 0 2rem;
+    }
+}
