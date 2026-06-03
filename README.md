@@ -24,7 +24,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 ### Links
 
 - Solution URL: [GitHub repo](https://github.com/Mr-HotHead/fem-recipe-page)
-- Live Site URL: [GitHub hosted page](mr-hothead.github.io/fem-recipe-page)
+- Live Site URL: [GitHub hosted page](https://mr-hothead.github.io/fem-recipe-page/)
 
 ## My process
 
